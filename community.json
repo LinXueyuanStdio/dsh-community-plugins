@@ -1453,7 +1453,7 @@
     "descriptionEn": "A one-install DSH investment bundle: installs the invest core with charts, watchlist, portfolio and strategy execution, plus 72 component plugins including 60 market-data and execution providers.",
     "repo": "https://github.com/LinXueyuanStdio/dsh-invest",
     "npm": "dsh-invest-workbench",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "category": "tools"
   },
   {
